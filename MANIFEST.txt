@@ -1,0 +1,27 @@
+Manuscript analysis code
+
+Files:
+README.md
+MANIFEST.txt
+run_analysis.R
+R/00_config.R
+R/utils_repertoire.R
+R/utils_enrichment.R
+R/01_overall_scRNA_FigS3.R
+R/02_B_cell_Fig5_S3_S4.R
+R/03_BCR_clone_Fig5_S4.R
+R/04_T_cell_Fig6_S3_S4_S5.R
+R/05_TCR_clone_Fig6_S5.R
+R/06_GSVA_FigS6.R
+R/07_module_scores_FigS6.R
+R/08_cellchat_FigS6.R
+
+Main input objects:
+- scRNA_curated.rds
+- Bcell_curated.rds
+- Tcell_curated.rds
+
+Main outputs:
+- results/figures/*.pdf
+- results/tables/*
+- results/sessionInfo.txt
